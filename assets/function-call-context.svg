@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<title>Calling addTax creates a new execution context inside the global one</title>
+<style>.m{font-family:Menlo, Consolas, 'DejaVu Sans Mono', monospace}</style>
+<defs><marker id="k" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1c1b18"/></marker><marker id="b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1553c0"/></marker><marker id="r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#c0341d"/></marker></defs>
+<rect width="640" height="360" fill="#ffffff"/>
+<rect x="20" y="20" width="600" height="320" rx="10" fill="#ffffff" stroke="#1c1b18" stroke-width="2"/>
+<path d="M270 60V340M20 60H620" stroke="#1c1b18" stroke-width="2"/>
+<text x="34" y="47" font-size="18" font-weight="700" fill="#1c1b18">Global execution context</text>
+<text x="34" y="86" font-size="17" fill="#64625c">Memory</text>
+<text x="284" y="86" font-size="17" fill="#64625c">Code</text>
+<rect x="32" y="100" width="226" height="34" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="42" y="123" font-size="17" class="m" fill="#1c1b18">price: 50</text>
+<rect x="32" y="150" width="226" height="34" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="42" y="173" font-size="17" class="m" fill="#1c1b18">addTax: { code }</text>
+<rect x="32" y="200" width="226" height="34" rx="6" fill="#f7df1e" stroke="#1c1b18" stroke-width="2"/>
+<text x="42" y="223" font-size="17" class="m" fill="#1c1b18">pen: undefined</text>
+<rect x="32" y="250" width="226" height="34" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="42" y="273" font-size="17" class="m" fill="#1c1b18">book: undefined</text>
+<rect x="284" y="100" width="322" height="196" rx="10" fill="#fdf5b0" stroke="#1c1b18" stroke-width="2"/>
+<text x="298" y="127" font-size="18" font-weight="700" fill="#1c1b18">addTax(price)</text>
+<path d="M284 140H606M436 140V296" stroke="#1c1b18" stroke-width="2"/>
+<text x="296" y="164" font-size="16" fill="#64625c">Memory</text>
+<text x="448" y="164" font-size="16" fill="#64625c">Code</text>
+<rect x="294" y="176" width="132" height="34" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="304" y="199" font-size="17" class="m" fill="#1c1b18">amount: 50</text>
+<rect x="294" y="222" width="132" height="34" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="304" y="245" font-size="17" class="m" fill="#1c1b18">total: 55</text>
+<text x="448" y="199" font-size="17" class="m" fill="#1c1b18">return total</text>
+<path d="M520 210V262C520 316 300 322 268 226" fill="none" stroke="#1553c0" stroke-width="3" stroke-linecap="round" marker-end="url(#b)"/>
+<text x="448" y="326" font-size="17" fill="#1553c0">55 goes back</text>
+</svg>

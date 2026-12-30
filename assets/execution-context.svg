@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="350" viewBox="0 0 640 350" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<title>An execution context has a memory part and a code part</title>
+<style>.m{font-family:Menlo, Consolas, 'DejaVu Sans Mono', monospace}</style>
+<defs><marker id="k" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1c1b18"/></marker><marker id="b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1553c0"/></marker><marker id="r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#c0341d"/></marker></defs>
+<rect width="640" height="350" fill="#ffffff"/>
+<rect x="20" y="20" width="600" height="310" rx="10" fill="#fdf5b0" stroke="#1c1b18" stroke-width="2"/>
+<text x="320" y="54" font-size="22" font-weight="700" fill="#1c1b18" text-anchor="middle">Execution context</text>
+<rect x="44" y="76" width="264" height="230" rx="10" fill="#ffffff" stroke="#1c1b18" stroke-width="2"/>
+<text x="64" y="108" font-size="19" font-weight="700" fill="#1c1b18">Memory</text>
+<text x="64" y="132" font-size="16" fill="#64625c">stores names and values</text>
+<rect x="64" y="154" width="224" height="34" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="74" y="177" font-size="17" class="m" fill="#1c1b18">city: "Kolkata"</text>
+<rect x="64" y="204" width="224" height="34" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="74" y="227" font-size="17" class="m" fill="#1c1b18">greet: { code }</text>
+<rect x="332" y="76" width="264" height="230" rx="10" fill="#ffffff" stroke="#1c1b18" stroke-width="2"/>
+<text x="352" y="108" font-size="19" font-weight="700" fill="#1c1b18">Code</text>
+<text x="352" y="132" font-size="16" fill="#64625c">runs one line at a time</text>
+<rect x="368" y="154" width="208" height="34" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="380" y="177" font-size="17" class="m" fill="#1c1b18">var city = ...</text>
+<rect x="368" y="204" width="208" height="34" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="380" y="227" font-size="17" class="m" fill="#1c1b18">greet()</text>
+<path d="M350 160V278" fill="none" stroke="#1c1b18" stroke-width="3" stroke-linecap="round" marker-end="url(#k)"/>
+</svg>

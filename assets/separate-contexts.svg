@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="390" viewBox="0 0 640 390" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<title>Each function call has its own snack variable</title>
+<style>.m{font-family:Menlo, Consolas, 'DejaVu Sans Mono', monospace}</style>
+<defs><marker id="k" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1c1b18"/></marker><marker id="b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1553c0"/></marker><marker id="r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#c0341d"/></marker></defs>
+<rect width="640" height="390" fill="#ffffff"/>
+<rect x="20" y="20" width="600" height="350" rx="10" fill="#ffffff" stroke="#1c1b18" stroke-width="2"/>
+<path d="M282 60V370M20 60H620" stroke="#1c1b18" stroke-width="2"/>
+<text x="34" y="47" font-size="18" font-weight="700" fill="#1c1b18">Global execution context</text>
+<text x="34" y="86" font-size="17" fill="#64625c">Memory</text>
+<text x="296" y="86" font-size="17" fill="#64625c">Code</text>
+<rect x="32" y="100" width="238" height="34" rx="6" fill="#f7df1e" stroke="#1c1b18" stroke-width="2"/>
+<text x="42" y="123" font-size="17" class="m" fill="#1c1b18">snack: "samosa"</text>
+<rect x="32" y="150" width="238" height="34" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="42" y="173" font-size="17" class="m" fill="#1c1b18">school: { code }</text>
+<rect x="32" y="200" width="238" height="34" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="42" y="223" font-size="17" class="m" fill="#1c1b18">office: { code }</text>
+<rect x="298" y="100" width="306" height="116" rx="10" fill="#fdf5b0" stroke="#1c1b18" stroke-width="2"/>
+<text x="314" y="128" font-size="18" font-weight="700" fill="#1c1b18">school()</text>
+<rect x="312" y="142" width="166" height="34" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="322" y="165" font-size="17" class="m" fill="#1c1b18">snack: "idli"</text>
+<text x="490" y="165" font-size="16" fill="#1c1b18">prints idli</text>
+<text x="314" y="203" font-size="16" fill="#64625c">its own memory</text>
+<rect x="298" y="232" width="306" height="116" rx="10" fill="#fdf5b0" stroke="#1c1b18" stroke-width="2"/>
+<text x="314" y="260" font-size="18" font-weight="700" fill="#1c1b18">office()</text>
+<rect x="312" y="274" width="166" height="34" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="322" y="297" font-size="17" class="m" fill="#1c1b18">snack: "poha"</text>
+<text x="490" y="297" font-size="16" fill="#1c1b18">prints poha</text>
+<text x="314" y="335" font-size="16" fill="#64625c">its own memory</text>
+<text x="32" y="300" font-size="17" fill="#64625c">Three separate</text>
+<text x="32" y="324" font-size="17" fill="#64625c">variables, same name</text>
+</svg>

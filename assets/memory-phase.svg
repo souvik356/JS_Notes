@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<title>Memory phase: variables are undefined and the function is stored fully</title>
+<style>.m{font-family:Menlo, Consolas, 'DejaVu Sans Mono', monospace}</style>
+<defs><marker id="k" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1c1b18"/></marker><marker id="b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1553c0"/></marker><marker id="r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#c0341d"/></marker></defs>
+<rect width="640" height="330" fill="#ffffff"/>
+<rect x="20" y="20" width="600" height="290" rx="10" fill="#ffffff" stroke="#1c1b18" stroke-width="2"/>
+<path d="M320 60V310M20 60H620" stroke="#1c1b18" stroke-width="2"/>
+<text x="34" y="47" font-size="18" font-weight="700" fill="#1c1b18">Global execution context</text>
+<text x="34" y="86" font-size="17" fill="#64625c">Memory</text>
+<text x="334" y="86" font-size="17" fill="#64625c">Code</text>
+<rect x="34" y="100" width="272" height="34" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="44" y="123" font-size="17" class="m" fill="#1c1b18">price: undefined</text>
+<rect x="34" y="148" width="272" height="34" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="44" y="171" font-size="17" class="m" fill="#1c1b18">addTax: { full code }</text>
+<rect x="34" y="196" width="272" height="34" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="44" y="219" font-size="17" class="m" fill="#1c1b18">pen: undefined</text>
+<rect x="34" y="244" width="272" height="34" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="44" y="267" font-size="17" class="m" fill="#1c1b18">book: undefined</text>
+<text x="470" y="180" font-size="19" fill="#1c1b18" text-anchor="middle">No line has run yet.</text>
+<text x="470" y="208" font-size="17" fill="#64625c" text-anchor="middle">Only the names are ready.</text>
+</svg>

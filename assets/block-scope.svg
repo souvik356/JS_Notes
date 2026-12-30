@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<title>price exists separately in the Block and Script scopes</title>
+<style>.m{font-family:Menlo, Consolas, 'DejaVu Sans Mono', monospace}</style>
+<defs><marker id="k" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1c1b18"/></marker><marker id="b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1553c0"/></marker><marker id="r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#c0341d"/></marker></defs>
+<rect width="640" height="340" fill="#ffffff"/>
+<rect x="20" y="20" width="600" height="300" rx="10" fill="#ffffff" stroke="#1c1b18" stroke-width="2"/>
+<path d="M20 62H620" stroke="#1c1b18" stroke-width="2"/>
+<text x="38" y="48" font-size="19" font-weight="700" fill="#1c1b18">Scope</text>
+<text x="602" y="48" font-size="16" fill="#64625c" text-anchor="end">as listed in DevTools</text>
+<rect x="34" y="78" width="572" height="90" rx="6" fill="#fdf5b0" stroke="#1c1b18" stroke-width="2"/>
+<text x="50" y="102" font-size="18" font-weight="700" fill="#1c1b18">Block</text>
+<text x="592" y="102" font-size="16" fill="#64625c" text-anchor="end">only inside { }</text>
+<text x="70" y="128" font-size="17" class="m" fill="#1c1b18">price: 20</text>
+<text x="70" y="156" font-size="17" class="m" fill="#1c1b18">quantity: 3</text>
+<rect x="34" y="178" width="572" height="62" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="50" y="202" font-size="18" font-weight="700" fill="#1c1b18">Script</text>
+<text x="592" y="202" font-size="16" fill="#64625c" text-anchor="end">global let and const</text>
+<text x="70" y="228" font-size="17" class="m" fill="#1c1b18">price: 100</text>
+<rect x="34" y="250" width="572" height="62" rx="6" fill="#f4f4f1" stroke="#bfbdb4" stroke-width="1"/>
+<text x="50" y="274" font-size="18" font-weight="700" fill="#1c1b18">Global</text>
+<text x="592" y="274" font-size="16" fill="#64625c" text-anchor="end">global var</text>
+<text x="70" y="300" font-size="17" class="m" fill="#1c1b18">shop: "Book Stall"</text>
+</svg>

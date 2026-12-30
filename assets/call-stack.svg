@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<title>The call stack grows with each call and shrinks when a function finishes</title>
+<style>.m{font-family:Menlo, Consolas, 'DejaVu Sans Mono', monospace}</style>
+<defs><marker id="k" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1c1b18"/></marker><marker id="b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1553c0"/></marker><marker id="r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#c0341d"/></marker></defs>
+<rect width="640" height="300" fill="#ffffff"/>
+<path d="M16 60V230H131V60" fill="none" stroke="#1c1b18" stroke-width="3"/>
+<rect x="23" y="184" width="101" height="38" rx="6" fill="#f7df1e" stroke="#1c1b18" stroke-width="2"/>
+<text x="73.5" y="209" font-size="16" fill="#1c1b18" text-anchor="middle">Global</text>
+<text x="73.5" y="258" font-size="17" font-weight="700" fill="#1c1b18" text-anchor="middle">Start</text>
+<text x="73.5" y="282" font-size="16" fill="#64625c" text-anchor="middle">program</text>
+<path d="M139 60V230H254V60" fill="none" stroke="#1c1b18" stroke-width="3"/>
+<rect x="146" y="184" width="101" height="38" rx="6" fill="#f4f4f1" stroke="#1c1b18" stroke-width="1"/>
+<text x="196.5" y="209" font-size="16" fill="#1c1b18" text-anchor="middle">Global</text>
+<rect x="146" y="138" width="101" height="38" rx="6" fill="#f7df1e" stroke="#1c1b18" stroke-width="2"/>
+<text x="196.5" y="163" font-size="16" fill="#1c1b18" text-anchor="middle">makeChai</text>
+<text x="196.5" y="258" font-size="17" font-weight="700" fill="#1c1b18" text-anchor="middle">Call</text>
+<text x="196.5" y="282" font-size="16" fill="#64625c" text-anchor="middle">makeChai</text>
+<path d="M262 60V230H377V60" fill="none" stroke="#1c1b18" stroke-width="3"/>
+<rect x="269" y="184" width="101" height="38" rx="6" fill="#f4f4f1" stroke="#1c1b18" stroke-width="1"/>
+<text x="319.5" y="209" font-size="16" fill="#1c1b18" text-anchor="middle">Global</text>
+<rect x="269" y="138" width="101" height="38" rx="6" fill="#f4f4f1" stroke="#1c1b18" stroke-width="1"/>
+<text x="319.5" y="163" font-size="16" fill="#1c1b18" text-anchor="middle">makeChai</text>
+<rect x="269" y="92" width="101" height="38" rx="6" fill="#f7df1e" stroke="#1c1b18" stroke-width="2"/>
+<text x="319.5" y="117" font-size="16" fill="#1c1b18" text-anchor="middle">boilWater</text>
+<text x="319.5" y="258" font-size="17" font-weight="700" fill="#1c1b18" text-anchor="middle">Call</text>
+<text x="319.5" y="282" font-size="16" fill="#64625c" text-anchor="middle">boilWater</text>
+<path d="M385 60V230H500V60" fill="none" stroke="#1c1b18" stroke-width="3"/>
+<rect x="392" y="184" width="101" height="38" rx="6" fill="#f4f4f1" stroke="#1c1b18" stroke-width="1"/>
+<text x="442.5" y="209" font-size="16" fill="#1c1b18" text-anchor="middle">Global</text>
+<rect x="392" y="138" width="101" height="38" rx="6" fill="#f7df1e" stroke="#1c1b18" stroke-width="2"/>
+<text x="442.5" y="163" font-size="16" fill="#1c1b18" text-anchor="middle">makeChai</text>
+<text x="442.5" y="258" font-size="17" font-weight="700" fill="#1c1b18" text-anchor="middle">Finish</text>
+<text x="442.5" y="282" font-size="16" fill="#64625c" text-anchor="middle">boilWater</text>
+<path d="M508 60V230H623V60" fill="none" stroke="#1c1b18" stroke-width="3"/>
+<rect x="515" y="184" width="101" height="38" rx="6" fill="#f7df1e" stroke="#1c1b18" stroke-width="2"/>
+<text x="565.5" y="209" font-size="16" fill="#1c1b18" text-anchor="middle">Global</text>
+<text x="565.5" y="258" font-size="17" font-weight="700" fill="#1c1b18" text-anchor="middle">Finish</text>
+<text x="565.5" y="282" font-size="16" fill="#64625c" text-anchor="middle">makeChai</text>
+<text x="16" y="36" font-size="18" fill="#1c1b18">The function on top is the one running now</text>
+</svg>

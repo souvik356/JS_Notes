@@ -1,0 +1,22 @@
+{
+  "name": "javascript-interview-notes",
+  "version": "4.0.0",
+  "private": true,
+  "description": "JavaScript interview notes as a fast, readable website and PDF.",
+  "scripts": {
+    "test": "node check-notes.js",
+    "build": "node build.js",
+    "build:html": "node build.js --no-pdf"
+  },
+  "author": "Souvik Roy",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^6.0.1",
+    "@fontsource-variable/jetbrains-mono": "^6.0.2",
+    "highlight.js": "^11.13.0",
+    "marked": "^15.0.12",
+    "puppeteer": "^24.43.1"
+  }
+}

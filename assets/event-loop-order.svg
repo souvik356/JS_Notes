@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<title>The order: normal code, all microtasks, one task, and repeat</title>
+<style>.m{font-family:Menlo, Consolas, 'DejaVu Sans Mono', monospace}</style>
+<defs><marker id="k" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1c1b18"/></marker><marker id="b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1553c0"/></marker><marker id="r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#c0341d"/></marker></defs>
+<rect width="640" height="300" fill="#ffffff"/>
+<rect x="20" y="60" width="176" height="130" rx="10" fill="#f7df1e" stroke="#1c1b18" stroke-width="2"/>
+<text x="108" y="96" font-size="24" font-weight="700" fill="#1c1b18" text-anchor="middle">1</text>
+<text x="108" y="130" font-size="19" font-weight="700" fill="#1c1b18" text-anchor="middle">Run the</text>
+<text x="108" y="158" font-size="19" fill="#1c1b18" text-anchor="middle">normal code</text>
+<rect x="232" y="60" width="176" height="130" rx="10" fill="#dfe9ff" stroke="#1c1b18" stroke-width="2"/>
+<text x="320" y="96" font-size="24" font-weight="700" fill="#1c1b18" text-anchor="middle">2</text>
+<text x="320" y="130" font-size="19" font-weight="700" fill="#1c1b18" text-anchor="middle">Run ALL</text>
+<text x="320" y="158" font-size="19" fill="#1c1b18" text-anchor="middle">microtasks</text>
+<rect x="444" y="60" width="176" height="130" rx="10" fill="#ffe3c2" stroke="#1c1b18" stroke-width="2"/>
+<text x="532" y="96" font-size="24" font-weight="700" fill="#1c1b18" text-anchor="middle">3</text>
+<text x="532" y="130" font-size="19" font-weight="700" fill="#1c1b18" text-anchor="middle">Run ONE</text>
+<text x="532" y="158" font-size="19" fill="#1c1b18" text-anchor="middle">callback task</text>
+<path d="M202 125H224" fill="none" stroke="#1c1b18" stroke-width="3" stroke-linecap="round" marker-end="url(#k)"/>
+<path d="M414 125H436" fill="none" stroke="#1c1b18" stroke-width="3" stroke-linecap="round" marker-end="url(#k)"/>
+<path d="M532 196V250H320V202" fill="none" stroke="#1553c0" stroke-width="3" stroke-linecap="round" marker-end="url(#b)"/>
+<text x="426" y="280" font-size="18" fill="#1553c0" text-anchor="middle">go back to step 2 every time</text>
+<text x="20" y="38" font-size="20" font-weight="700" fill="#1c1b18">The full rule of the event loop</text>
+</svg>

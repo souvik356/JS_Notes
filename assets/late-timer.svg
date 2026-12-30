@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<title>The timer ends at 5 seconds but the callback runs at 10 seconds</title>
+<style>.m{font-family:Menlo, Consolas, 'DejaVu Sans Mono', monospace}</style>
+<defs><marker id="k" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1c1b18"/></marker><marker id="b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1553c0"/></marker><marker id="r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#c0341d"/></marker></defs>
+<rect width="640" height="330" fill="#ffffff"/>
+<path d="M150 50V270" stroke="#bfbdb4" stroke-width="2"/>
+<text x="150" y="38" font-size="18" font-weight="700" fill="#1c1b18" text-anchor="middle">0 s</text>
+<path d="M370 50V270" stroke="#bfbdb4" stroke-width="2"/>
+<text x="370" y="38" font-size="18" font-weight="700" fill="#1c1b18" text-anchor="middle">5 s</text>
+<path d="M590 50V270" stroke="#bfbdb4" stroke-width="2"/>
+<text x="590" y="38" font-size="18" font-weight="700" fill="#1c1b18" text-anchor="middle">10 s</text>
+<text x="20" y="92" font-size="18" fill="#1c1b18">Main thread</text>
+<rect x="150" y="66" width="440" height="42" rx="6" fill="#f7df1e" stroke="#1c1b18" stroke-width="2"/>
+<text x="370" y="93" font-size="18" fill="#1c1b18" text-anchor="middle">busy with the long loop</text>
+<text x="20" y="157" font-size="18" fill="#1c1b18">Timer</text>
+<rect x="150" y="131" width="220" height="42" rx="6" fill="#dff0dc" stroke="#1c1b18" stroke-width="2"/>
+<text x="260" y="158" font-size="18" fill="#1c1b18" text-anchor="middle">counting 5 s</text>
+<text x="20" y="222" font-size="18" fill="#1c1b18">cb</text>
+<rect x="370" y="196" width="212" height="42" rx="6" fill="#ffe3c2" stroke="#1c1b18" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="475.6" y="223" font-size="18" fill="#1c1b18" text-anchor="middle">waiting in the queue</text>
+<path d="M590 298V278" fill="none" stroke="#1553c0" stroke-width="3" stroke-linecap="round" marker-end="url(#b)"/>
+<text x="590" y="318" font-size="18" font-weight="700" fill="#1553c0" text-anchor="end">cb runs here</text>
+</svg>

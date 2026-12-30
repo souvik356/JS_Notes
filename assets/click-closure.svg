@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="250" viewBox="0 0 640 250" font-family="Arial, Helvetica, 'Liberation Sans', sans-serif">
+<title>The click callback carries the count variable with it</title>
+<style>.m{font-family:Menlo, Consolas, 'DejaVu Sans Mono', monospace}</style>
+<defs><marker id="k" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1c1b18"/></marker><marker id="b" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#1553c0"/></marker><marker id="r" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#c0341d"/></marker></defs>
+<rect width="640" height="250" fill="#ffffff"/>
+<rect x="20" y="80" width="150" height="70" rx="10" fill="#f7df1e" stroke="#1c1b18" stroke-width="2"/>
+<text x="95" y="122" font-size="19" font-weight="700" fill="#1c1b18" text-anchor="middle">Click me</text>
+<path d="M178 115H236" fill="none" stroke="#1c1b18" stroke-width="3" stroke-linecap="round" marker-end="url(#k)"/>
+<text x="207" y="98" font-size="16" fill="#64625c" text-anchor="middle">click</text>
+<rect x="248" y="30" width="372" height="190" rx="10" fill="#f4f4f1" stroke="#1c1b18" stroke-width="2"/>
+<text x="266" y="60" font-size="19" font-weight="700" fill="#1c1b18">Closure</text>
+<text x="602" y="60" font-size="16" fill="#64625c" text-anchor="end">stays in memory</text>
+<rect x="266" y="80" width="170" height="116" rx="10" fill="#ffffff" stroke="#1c1b18" stroke-width="2"/>
+<text x="351" y="130" font-size="19" font-weight="700" fill="#1c1b18" text-anchor="middle">callback</text>
+<text x="351" y="156" font-size="16" fill="#64625c" text-anchor="middle">runs each time</text>
+<rect x="486" y="80" width="116" height="116" rx="10" fill="#fdf5b0" stroke="#1c1b18" stroke-width="2"/>
+<text x="544" y="120" font-size="17" class="m" fill="#1c1b18" text-anchor="middle">count</text>
+<text x="544" y="166" font-size="34" font-weight="700" fill="#1c1b18" text-anchor="middle">3</text>
+<path d="M440 138H476" fill="none" stroke="#1553c0" stroke-width="3" stroke-linecap="round" marker-end="url(#b)"/>
+</svg>
